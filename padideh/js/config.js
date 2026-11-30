@@ -1,4 +1,4 @@
-// ⚙️ تنظیمات اصلی سایت — فقط این فایل و products-data.js را ویرایش کنید
+// ⚙️ products-data.js 
 const SITE={
   brand:"پدیده ادز",
   phone:"+989377511474",          // شماره ادمین
